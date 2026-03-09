@@ -1,0 +1,162 @@
+.yeseva-one-regular {
+  font-family: "Yeseva One", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #131313;
+}
+
+header{
+    margin-top: 107px;
+    margin-right: 296px;
+}
+
+.div__main{
+    position: relative;
+    margin: 45px 134px 127px 194px;
+    max-width: 1440px;
+    
+}
+
+.div__socials{
+    display: flex;
+    justify-content: end;
+    align-items: end;
+    gap: 60px;
+}
+
+.div__socials-href{
+    text-decoration: none;
+    font-family: Yeseva One;
+    font-weight: 400;
+    font-size: 14px;
+    color: #FFFFFF; 
+    opacity: 30%;
+}
+
+.main__items{
+    max-width: 442px;
+}
+
+.div__tag{
+   display: flex;
+   flex-direction: row;
+}
+
+.main__tag{
+    font-family: Yeseva One;
+    font-weight: 700;
+    font-size: 27px;
+    color:#E3B873 ;
+}
+
+.main__line{
+    width: 92px;
+    height: 1px;
+    background-color: #E3B873;
+    margin-top: 50px;
+}
+
+.main__text-informaition{
+    padding-top: 34px;
+    padding-bottom: 42px;
+    font-family: Yeseva One;
+    font-weight: 400;
+    font-size: 14px;
+    color: #FFFFFF;
+}
+
+.main__information-list{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); 
+    gap: 34px;
+}
+
+.div__information-tag{
+    font-family: Yeseva One;
+    font-weight: 400;
+    font-size: 18px;
+    color: #E3B873;
+}
+
+.div__information-text{
+    font-family: Yeseva One;
+    font-weight: 400;
+    font-size: 14px;
+    color: #FFFFFF;
+}
+
+.main__img{
+    display: none;
+    
+    position: absolute;
+    right: 0;
+    top: 0;
+}
+
+.second__img{
+    display: none;
+    
+    position: absolute;
+    right: 0;
+    top: 0;
+}
+
+.third__img{
+    display: none;
+    
+    position: absolute;
+    right: 0;
+    top: 0;
+}
+
+.navigation{
+    display: flex;
+    gap: 17px;
+    padding-top: 81px;
+}
+
+.strelka{
+    transform: rotate(180deg);
+}
+
+.tochka{
+  width: 10px;          
+  height: 10px;         
+  background-color: #FFFFFF;
+  opacity: 30%;
+  border-radius: 50%;
+}
+
+.next{
+ background: url('images/srtelka.svg');
+  background-size: 42px;
+  background-repeat: no-repeat;
+  background-position: center;
+  transform: rotate(180deg);
+  width: 41px;
+  height: 13px;
+  border: none;
+  cursor: pointer;
+}
+
+.last{
+ background: url('images/srtelka.svg');
+  background-size: 42px;
+  background-repeat: no-repeat;
+  background-position: center;
+  width: 41px;
+  height: 13px;
+  border: none;
+  cursor: pointer;
+  
+
+}
